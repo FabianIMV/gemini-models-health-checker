@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-17T19:25:15.849Z",
+  "timestamp": "2026-12-17T23:11:03.042Z",
   "fabian": {
     "flash": {
       "status": "offline",
@@ -15,13 +15,13 @@
   "vicente": {
     "flash": {
       "status": "online",
-      "responseTime": 5510,
+      "responseTime": 424,
       "error": ""
     },
     "pro": {
-      "status": "online",
-      "responseTime": 194550,
-      "error": ""
+      "status": "offline",
+      "responseTime": 0,
+      "error": "[GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-pro:generateContent: [503 Service Unavailable] This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
     }
   }
 }

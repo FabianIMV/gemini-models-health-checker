@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-18T23:57:00.962Z",
+  "timestamp": "2026-12-19T03:13:02.815Z",
   "fabian": {
     "flash": {
       "status": "offline",
@@ -15,12 +15,12 @@
   "vicente": {
     "flash": {
       "status": "online",
-      "responseTime": 378,
+      "responseTime": 424,
       "error": ""
     },
     "pro": {
       "status": "online",
-      "responseTime": 24927,
+      "responseTime": 137616,
       "error": ""
     }
   }
